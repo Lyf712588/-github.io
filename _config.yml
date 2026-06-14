@@ -1,4 +1,4 @@
-# Welcome to Jekyll!
+# Welcome to 我想张阿清了的网站!
 #
 # This config file is meant for settings that affect your whole blog.
 #
@@ -6,12 +6,12 @@
 # https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/#yaml
 # https://learnxinyminutes.com/docs/yaml/
 
-title: Edit _config.yml to set your title!
-description: This is where the description of your site will go. You should change it by editing the _config.yml file. It can be as long as you like! Happy blogging... ❤
-github_username: jph00
+title:我想张阿清了的网站!
+description: 我想将对你的思念，寄予散落的星子，但愿那点点的星光能照进你的窗前，伴你好眠 ❤
+github_username: 想你了
 
 # Email and twitter are optional:
-email:
+email:laiyifan712588@outlook.com
 twitter_username:
 
 # Set this to true to get LaTeX math equation support
